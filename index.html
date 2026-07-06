@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ngunying — Cerita Budaya Interaktif</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Inter:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="thread-wrap">
+      <div id="thread-track">
+        <div id="thread-fill"></div>
+        <div id="thread-dot"></div>
+      </div>
+    </div>
+
+    <!-- ================= SECTION 1 — HOMEPAGE ================= -->
+    <section id="hero">
+      <!-- Background Default -->
+      <div
+        class="hero-layer hero-bg"
+        id="heroBg"
+        style="background-image: url(&quot;assets/homepagebg.png&quot;)"
+      ></div>
+
+      <!-- Background Reveal -->
+      <div
+        class="hero-layer hero-vibe"
+        id="heroVibe"
+        style="background-image: url(&quot;assets/vibehomepagebg.png&quot;)"
+      ></div>
+
+      <!-- HERO CONTENT -->
+      <div class="hero-content">
+        <!-- Subtitle -->
+        <div class="hero-top-left reveal">
+          <span class="eyebrow"> INTERACTIVE CULTURAL STORY </span>
+        </div>
+
+        <!-- Logo -->
+        <div class="hero-center">
+          <img
+            src="assets/judulhomepage.png"
+            alt="NGUNYING"
+            class="hero-title-img reveal"
+            id="heroTitle"
+          />
+        </div>
+
+        <!-- Scroll -->
+        <div class="hero-scroll reveal">
+          <span>S</span>
+          <span>C</span>
+          <span>R</span>
+          <span>O</span>
+          <span>L</span>
+          <span>L</span>
+
+          <div class="scroll-line">
+            <span class="scroll-dot"></span>
+          </div>
+
+          <span>T</span>
+          <span>O</span>
+          <span> </span>
+
+          <span>E</span>
+          <span>X</span>
+          <span>P</span>
+          <span>L</span>
+          <span>O</span>
+          <span>R</span>
+          <span>E</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 2 — QUOTES + WHEEL ================= -->
+    <section id="quotes" class="reveal">
+      <div class="quotes-grid">
+        <div class="quotes-col">
+          <span class="eyebrow"></span>
+          <div class="quote-rotator" id="quoteRotator">
+            <p class="quote-item active">
+              "Modernitas boleh jalan terus, tapi koneksi sama leluhur jangan
+              sampai putus. Keep it authentic, keep it cultural."
+            </p>
+            <p class="quote-item">
+              "Ada hal-hal yang nggak bisa dijelasin pake logika, tapi bisa
+              dirasain lewat rasa. That’s the magic of our culture."
+            </p>
+            <p class="quote-item">
+              "Saat raga menari dan jiwa terkoneksi dengan tradisi, di situ kita
+              sadar kalau warisan leluhur itu nggak akan pernah mati."
+            </p>
+            <p class="quote-item">
+              "Melihat tradisi bukan cuma pakai mata, tapi pake jiwa. Karena
+              yang sakral, selalu punya cara buat bikin kita merinding kagum."
+            </p>
+          </div>
+        </div>
+        <div class="wheel-col">
+          <div class="wheel-wrap">
+            <div class="wheel-track" id="wheelTrack"></div>
+            <div class="wheel-center">
+              <span>DOKUMENTASI</span>
+            </div>
+          </div>
+          <p class="wheel-hint">Klik salah satu foto untuk memperbesar</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- lightbox -->
+    <div id="lightbox" class="lightbox">
+      <button id="lightboxClose" class="lightbox-close">&times;</button>
+      <img id="lightboxImg" src="" alt="Dokumentasi Ngunying" />
+    </div>
+
+    <!-- ================= SECTION 3 — INTI PENJELASAN ================= -->
+    <section id="core" class="reveal">
+      <div class="core-block">
+        <p class="core-hook">
+          Kalau ini pertama kalinya<br />
+          kamu melihat Ngunying,
+          <br /><br />
+          kemungkinan besar ada satu<br />
+          pertanyaan yang langsung muncul.
+        </p>
+
+        <h2 class="big-q">"Kok bisa?"</h2>
+        <p class="body-text">
+          Melihat orang menusuk badannya sendiri pakai keris pasti bikin kita
+          mikir, 'Kok bisa ya? Kok nggak luka?' Tapi buat masyarakat Bali, ini
+          bukan sulap atau ajang pamer ilmu kebal.
+        </p>
+        <p class="body-text">
+          Di beberapa daerah, tradisi ini lebih dikenal sebagai
+          <strong>Ngurek</strong>, dari kata <em>urek</em> yang berarti
+          melubangi atau menusuk. Walau penyebutannya berbeda, makna yang dibawa
+          tetap sama. Ini adalah cara paling tulus dan totalitas dari masyarakat
+          Bali untuk menunjukkan rasa hormat dan ibadah mereka kepada Sang Hyang
+          Widhi Wasa.
+        </p>
+      </div>
+
+      <div class="core-block align-right">
+        <span class="eyebrow"></span>
+        <h2 class="big-q">"Kenapa tidak terluka?"</h2>
+        <p class="body-text">
+          Jawabannya berkaitan dengan <strong>kerauhan</strong>, kondisi ketika
+          seseorang dipercaya menerima kehadiran roh leluhur atau dewa ke dalam
+          tubuhnya. Roh itulah yang diyakini menjaga tubuh pelaku agar kebal
+          terhadap senjata tajam.
+        </p>
+        <p class="body-text">
+          Karena itu, Ngunying tidak dipandang sebagai aksi kebal atau
+          pertunjukan ekstrem, melainkan bagian dari perjalanan spiritual yang
+          hanya dijalankan pada momen-momen tertentu.
+        </p>
+      </div>
+
+      <div class="core-block">
+        <span class="eyebrow"></span>
+        <h2 class="big-q">Lebih dari sekadar pusaka.</h2>
+        <p class="body-text">
+          Keunikan tradisi ini sebenarnya terletak pada keberagaman sarananya di
+          setiap desa. Walaupun di beberapa daerah prosesi ini tidak menggunakan
+          keris, melainkan memakai pusaka sakral lain seperti tombak, taji, atau
+          kain suci, namun esensi persembahannya tetap sama. Di antara berbagai
+          sarana tersebut, keris memang menjadi yang paling banyak digunakan.
+          Bagi masyarakat Bali sendiri, keris bukan hanya senjata tradisional
+          biasa. Keris adalah simbol kehormatan, perlindungan, keberanian, dan
+          tanggung jawab yang diwariskan turun-temurun sebagai pusaka keluarga
+          yang disucikan secara berkala.
+        </p>
+        <p class="body-text">
+          Itulah mengapa keris yang dipakai dalam ritual Ngunying pun tidak
+          boleh sembarangan, melainkan harus pusaka khusus yang telah disucikan.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 4 — TAHUKAH KAMU ================= -->
+    <section id="facts" class="reveal">
+      <img src="assets/section4.png" alt="" class="facts-bg-accent" />
+      <h2 class="facts-title">Tahukah Kamu?</h2>
+
+      <div class="facts-divider"></div>
+
+      <p class="facts-subtitle">
+        Fakta menarik tentang ritual Ngunying yang jarang diketahui banyak
+        orang.
+      </p>
+      <div class="facts-grid" id="factsGrid"></div>
+    </section>
+
+    <!-- ================= SECTION 5 — MYTH & FACT ================= -->
+    <section id="mythfact" class="reveal">
+      <span class="eyebrow">Myth &amp; Fact</span>
+      <h2 class="section-title">Tidak semua yang terdengar, benar adanya.</h2>
+      <p class="body-text intro">
+        Yuk, bedakan mana yang hanya mitos dan mana yang merupakan fakta.
+      </p>
+      <div class="mf-columns">
+        <div class="mf-col">
+          <div id="mythList" class="mf-cardlist"></div>
+        </div>
+
+        <div class="mf-col">
+          <div id="factList" class="mf-cardlist"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 6 — MINI QUIZ ================= -->
+    <section
+      id="quiz"
+      class="reveal"
+      style="background-image: url(&quot;assets/quizbg.png&quot;)"
+    >
+      <div class="quiz-overlay"></div>
+      <div class="quiz-inner">
+        <h2 class="quiz-title">
+          Seberapa jauh<br />
+          kamu mengenal Ngunying?
+        </h2>
+
+        <div class="quiz-divider"></div>
+
+        <p class="quiz-subtitle">
+          Tidak perlu sempurna. Cukup lihat seberapa banyak cerita yang berhasil
+          kamu tangkap sampai di sini.
+        </p>
+        <div class="quiz-box">
+          <div id="quizActive">
+            <div class="quiz-progress-wrap">
+              <div class="quiz-progress-bar">
+                <div class="quiz-progress-fill" id="quizProgressFill"></div>
+              </div>
+
+              <div class="q-progress" id="qProgress">SOAL 1 / 6</div>
+            </div>
+            <div class="q-text" id="qText"></div>
+            <div class="q-options" id="qOptions"></div>
+            <div class="q-feedback" id="qFeedback"></div>
+            <button class="q-next" id="qNext">Lanjut →</button>
+          </div>
+          <div class="quiz-result" id="quizResult">
+            <div class="score" id="qScore">0/6</div>
+            <p id="qResultText"></p>
+            <button class="quiz-restart" id="qRestart">Ulangi Kuis</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+      <p class="footer-desc">
+        Interactive Cultural Story that introduces the meaning, values, and
+        philosophy behind one of Bali's sacred traditions.
+      </p>
+      <p class="footer-credit">
+        Designed &amp; Developed by<br />I Nyoman Harrys Primaharta
+      </p>
+      <p class="footer-copy">© 2026 Ngunying. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
